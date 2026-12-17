@@ -13,3 +13,5 @@ Run it with:
 ```sh
 node main.ts
 ```
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db
